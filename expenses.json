@@ -1,8 +1,14 @@
 [
     {
-        "item_name": "jeans",
-        "item_cost": "1000",
-        "date": "22-Feb-2026 | 23:34",
-        "category": "Clothes"
+        "date": "05-Apr-2026 | 21:13",
+        "Item": "BIJILI",
+        "Amount": "1000",
+        "Category": "bills"
+    },
+    {
+        "date": "05-Apr-2026 | 21:14",
+        "Item": "BURGUR ",
+        "Amount": "50",
+        "Category": "Food"
     }
 ]
